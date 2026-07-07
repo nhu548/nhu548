@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi there 👋 I'm Hoai Nhu
 
-<!--
-**nhu548/nhu548** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Automation Engineer
 
-Here are some ideas to get you started:
+I specialize in building scalable automation frameworks for Web and API testing using Java and Selenium.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+
+- Java
+- Selenium WebDriver
+- REST Assured
+- TestNG
+- Maven
+- Jenkins
+- SQL
+- Git & GitHub
+
+---
+
+## 🚀 Featured Project
+
+### Banking Automation Framework
+
+A production-style automation testing framework built with:
+
+- UI Automation
+- API Automation
+- Hybrid Testing
+- Dynamic Test Data
+- Jenkins CI
+- Extent Report
+- Excel Execution Summary
+
+🔗 Repository
+
+https://github.com/nhu548/banking-automation-framework
+
+---
+
+## 📫 Contact
+
+- LinkedIn: www.linkedin.com/in/nhu-nguyen-716868130
+- Email: nguyenthihoainhu07@gmail.com
